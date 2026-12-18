@@ -6,7 +6,7 @@
     <description>Recent content in Reserach on JaeSim&#39;s Workspace</description>
     <generator>Hugo</generator>
     <language>ko-kr</language>
-    <lastBuildDate>Mon, 04 Aug 2025 09:44:51 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:01:34 +0900</lastBuildDate>
     <atom:link href="https://JaeSim.github.io/categories/reserach/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>2025 ICDE</title>
@@ -38,10 +38,17 @@
     </item>
     <item>
       <title>LLM Build</title>
-      <link>https://JaeSim.github.io/research-study/brief/llm-build/</link>
+      <link>https://JaeSim.github.io/research-study/common/llm-build/</link>
       <pubDate>Mon, 04 Aug 2025 09:44:51 +0900</pubDate>
-      <guid>https://JaeSim.github.io/research-study/brief/llm-build/</guid>
+      <guid>https://JaeSim.github.io/research-study/common/llm-build/</guid>
       <description>&lt;h1 id=&#34;llm-을-바닥부터-만들기-를-보고-나서-요약&#34;&gt;&#xD;&#xA;  &lt;strong&gt;LLM 을 바닥부터 만들기 를 보고 나서 요약&lt;/strong&gt;&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#llm-%ec%9d%84-%eb%b0%94%eb%8b%a5%eb%b6%80%ed%84%b0-%eb%a7%8c%eb%93%a4%ea%b8%b0-%eb%a5%bc-%eb%b3%b4%ea%b3%a0-%eb%82%98%ec%84%9c-%ec%9a%94%ec%95%bd&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;h2 id=&#34;영상-내용&#34;&gt;&#xD;&#xA;  &lt;strong&gt;영상 내용&lt;/strong&gt;&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#%ec%98%81%ec%83%81-%eb%82%b4%ec%9a%a9&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;LLM을 만들때는 1) 사전훈련(pretraining), 2) 미세조정(fine-tuning) 동작을 수행&lt;/li&gt;&#xA;&lt;li&gt;파인튜닝은 특별한 데이터셋이 필요함.&lt;/li&gt;&#xA;&lt;li&gt;사전 훈련된 녀석에게 내가 가진 데이터셋을 원래 사전학습에 사용했던 데이터셋 모양으로 만들어서 다시 추가 학습을 진행하는것&lt;/li&gt;&#xA;&lt;li&gt;따라서 이전에 잘하는 것이 망가질 수 있음&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;느낀점&#34;&gt;&#xD;&#xA;  &lt;strong&gt;느낀점&lt;/strong&gt;&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#%eb%8a%90%eb%82%80%ec%a0%90&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;code&gt;AI를 사용하는 능력&lt;/code&gt; 보다는 &lt;code&gt;AI agent를 만드는 능력&lt;/code&gt;이 필요&#xA;&lt;ul&gt;&#xA;&lt;li&gt;detail하게는 몰라도 되지만, 자신의 도메인에 붙일 수 있는 실무 능력이 필요&lt;/li&gt;&#xA;&lt;li&gt;fine-tuning 능력이 필요&lt;/li&gt;&#xA;&lt;li&gt;공부하자..&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;참조&#34;&gt;&#xD;&#xA;  &lt;strong&gt;참조&lt;/strong&gt;&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#%ec%b0%b8%ec%a1%b0&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.youtube.com/watch?v=osv2csoHVAo&#34;&gt;https://www.youtube.com/watch?v=osv2csoHVAo&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Academic Writing (Not Completed)</title>
+      <link>https://JaeSim.github.io/research-study/common/academic-writing/</link>
+      <pubDate>Fri, 18 Dec 2026 16:01:34 +0900</pubDate>
+      <guid>https://JaeSim.github.io/research-study/common/academic-writing/</guid>
+      <description>&lt;h1 id=&#34;아카데믹-라이팅-공부-미완&#34;&gt;&#xD;&#xA;  &lt;strong&gt;아카데믹 라이팅 공부 (미완)&lt;/strong&gt;&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#%ec%95%84%ec%b9%b4%eb%8d%b0%eb%af%b9-%eb%9d%bc%ec%9d%b4%ed%8c%85-%ea%b3%b5%eb%b6%80-%eb%af%b8%ec%99%84&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;p&gt;&lt;strong&gt;Key Principle&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;priciple 1) 불필요한 word pharse 등을 cut해라&lt;/li&gt;&#xA;&lt;li&gt;priciple 2) 능동태 쓸것 [ subject + verb + object ]&lt;/li&gt;&#xA;&lt;li&gt;priciple 3) verb랑 같이 써라, stong verb쓰고, verb를 nouns(동사)로 바꾸지말고, verb를 숨기지마라(찾기 어렵게 뒤지 마라)&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;noun 대신 verb 사용해라&#xA;동명사같은것들을 동사로 하자..&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;불필요한 용어나 약어 쓰지 말것  jargon, acronyms&#xA;약어 정의 함부로 하지 말 것. [ 정말 널리 통용된 것만 할것 ]&#xA;안좋은예시) microRNA 를 miR로 정의.&#xA;RNA로 mIR을 다시 정의함&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

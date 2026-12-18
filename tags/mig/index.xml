@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>MIG on JaeSim&#39;s Workspace</title>
+    <link>https://JaeSim.github.io/tags/mig/</link>
+    <description>Recent content in MIG on JaeSim&#39;s Workspace</description>
+    <generator>Hugo</generator>
+    <language>ko-kr</language>
+    <lastBuildDate>Thu, 30 Apr 2026 10:12:45 +0900</lastBuildDate>
+    <atom:link href="https://JaeSim.github.io/tags/mig/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>3. MPS (Multi-Process Service)</title>
+      <link>https://JaeSim.github.io/gpu/mps/</link>
+      <pubDate>Thu, 30 Apr 2026 10:12:45 +0900</pubDate>
+      <guid>https://JaeSim.github.io/gpu/mps/</guid>
+      <description>&lt;h1 id=&#34;3-mps-multi-process-service&#34;&gt;&#xD;&#xA;  &lt;strong&gt;3. MPS (Multi-Process Service)&lt;/strong&gt;&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#3-mps-multi-process-service&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;p&gt;Reference : &lt;a href=&#34;https://docs.nvidia.com/deploy/mps/index.html&#34;&gt;https://docs.nvidia.com/deploy/mps/index.html&lt;/a&gt; &lt;br&gt;&#xA;Refrence : &lt;a href=&#34;https://developer.download.nvidia.com/compute/DevZone/C/html_x64/6_Advanced/simpleHyperQ/doc/HyperQ.pdf&#34;&gt;https://developer.download.nvidia.com/compute/DevZone/C/html_x64/6_Advanced/simpleHyperQ/doc/HyperQ.pdf&lt;/a&gt;&lt;/p&gt;&#xA;&lt;img src=&#34;https://JaeSim.github.io/images/gpu/ms_mps_mig.png&#34; alt=&#34;ms_mps_mig&#34; style=&#34;width:90%; background-color:white;&#34; /&gt;&#xD;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;MS 와 MPS, MIG 간의 차이는 위 그림과 같고, 아래 그림은 Volta MPS부터 동작하는 도식화인데, 최신 GPU는 오른쪽 그림고 같다고 이해하자&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;img src=&#34;https://JaeSim.github.io/images/gpu/volta_mps.png&#34; alt=&#34;volta_mps&#34; style=&#34;width:90%; background-color:white;&#34; /&gt;&#xD;&#xA;&lt;h2 id=&#34;mps-multi-process-service&#34;&gt;&#xD;&#xA;  &lt;strong&gt;MPS (Multi-Process Service)&lt;/strong&gt;&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#mps-multi-process-service&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;MPS는 CUDA API에 호환되는(binary-compatible) client-server runtime 구현체 이다.&lt;br&gt;&#xA;MPS의 runtime architecture는 CUDA application이 GPU의 Hyper-Q를 활용하도록 구현되었다. &lt;br&gt;&#xA;다음 3개로 구성되어 있다&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Control Daemon Process : Client 와 server 와 연결관리하면서  server의 start/stop을 하는 daemon process&lt;/li&gt;&#xA;&lt;li&gt;Client Runtime : CUDA Driver Linary에 built in 되어 있는 것으로, CUDA Application이 mps를 쓰기 위해 필요 &lt;br&gt;&#xA;각 CUDA 프로세스 안에서 MPS 서버로 요청을 보내는 인터페이스&lt;/li&gt;&#xA;&lt;li&gt;Server Process : client 요청들을 모아서 GPU에 전달하는 (+동시수행을 요청하는) process&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Hyper-Q : 란 어쩌구 저쩌고?~~&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>4. MIG (Multi-Instance GPU)</title>
+      <link>https://JaeSim.github.io/gpu/mig/</link>
+      <pubDate>Wed, 29 Apr 2026 10:27:34 +0900</pubDate>
+      <guid>https://JaeSim.github.io/gpu/mig/</guid>
+      <description>&lt;h1 id=&#34;4-mig-multi-instance-gpu&#34;&gt;&#xD;&#xA;  &lt;strong&gt;4. MIG (Multi-Instance GPU)&lt;/strong&gt;&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#4-mig-multi-instance-gpu&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;p&gt;Reference : &lt;a href=&#34;https://docs.nvidia.com/datacenter/tesla/mig-user-guide/index.html&#34;&gt;https://docs.nvidia.com/datacenter/tesla/mig-user-guide/index.html&lt;/a&gt; &lt;br&gt;&#xA;Reference : &lt;a href=&#34;https://research.colfax-intl.com/sharing-nvidia-gpus-at-the-system-level-time-sliced-and-mig-backed-vgpus/&#34;&gt;https://research.colfax-intl.com/sharing-nvidia-gpus-at-the-system-level-time-sliced-and-mig-backed-vgpus/&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&amp;lt;미완&amp;gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

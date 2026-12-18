@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>LLM Serving on JaeSim&#39;s Workspace</title>
+    <link>https://JaeSim.github.io/categories/llm-serving/</link>
+    <description>Recent content in LLM Serving on JaeSim&#39;s Workspace</description>
+    <generator>Hugo</generator>
+    <language>ko-kr</language>
+    <lastBuildDate>Fri, 08 May 2026 14:48:34 +0900</lastBuildDate>
+    <atom:link href="https://JaeSim.github.io/categories/llm-serving/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>vLLM</title>
+      <link>https://JaeSim.github.io/research-study/more-deep/vllm/</link>
+      <pubDate>Fri, 08 May 2026 14:48:34 +0900</pubDate>
+      <guid>https://JaeSim.github.io/research-study/more-deep/vllm/</guid>
+      <description>&lt;h1 id=&#34;vllm-&#34;&gt;&#xD;&#xA;  &lt;strong&gt;vLLM ()&lt;/strong&gt;&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#vllm-&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h1&gt;&#xD;&#xA;&lt;p&gt;&lt;strong&gt;A high-throughput and memory-efficient inference and serving engine for LLMs&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Reference : &lt;a href=&#34;https://docs.vllm.ai/en/v0.6.3/getting_started/installation.html&#34;&gt;https://docs.vllm.ai/en/v0.6.3/getting_started/installation.html&lt;/a&gt; &lt;br&gt;&#xA;Reference : &lt;a href=&#34;https://github.com/vllm-project/vllm&#34;&gt;https://github.com/vllm-project/vllm&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;기원&#34;&gt;&#xD;&#xA;  &lt;strong&gt;기원&lt;/strong&gt;&#xD;&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#%ea%b8%b0%ec%9b%90&#34;&gt;#&lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;UC 버클리 sky computing lab에서 개발  - &lt;a href=&#34;https://sky.cs.berkeley.edu/&#34;&gt;https://sky.cs.berkeley.edu/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

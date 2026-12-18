@@ -6,27 +6,55 @@
     <description>Recent content in Categories on JaeSim&#39;s Workspace</description>
     <generator>Hugo</generator>
     <language>ko-kr</language>
-    <lastBuildDate>Fri, 24 Apr 2026 14:49:24 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:01:34 +0900</lastBuildDate>
     <atom:link href="https://JaeSim.github.io/categories/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Reserach</title>
+      <link>https://JaeSim.github.io/categories/reserach/</link>
+      <pubDate>Fri, 18 Dec 2026 16:01:34 +0900</pubDate>
+      <guid>https://JaeSim.github.io/categories/reserach/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Study</title>
+      <link>https://JaeSim.github.io/categories/study/</link>
+      <pubDate>Fri, 18 Dec 2026 16:01:34 +0900</pubDate>
+      <guid>https://JaeSim.github.io/categories/study/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>LLM</title>
+      <link>https://JaeSim.github.io/categories/llm/</link>
+      <pubDate>Fri, 08 May 2026 14:48:34 +0900</pubDate>
+      <guid>https://JaeSim.github.io/categories/llm/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>LLM Serving</title>
+      <link>https://JaeSim.github.io/categories/llm-serving/</link>
+      <pubDate>Fri, 08 May 2026 14:48:34 +0900</pubDate>
+      <guid>https://JaeSim.github.io/categories/llm-serving/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>NVIDA</title>
+      <link>https://JaeSim.github.io/categories/nvida/</link>
+      <pubDate>Fri, 08 May 2026 14:48:34 +0900</pubDate>
+      <guid>https://JaeSim.github.io/categories/nvida/</guid>
+      <description></description>
+    </item>
     <item>
       <title>CUDA</title>
       <link>https://JaeSim.github.io/categories/cuda/</link>
-      <pubDate>Fri, 24 Apr 2026 14:49:24 +0900</pubDate>
+      <pubDate>Thu, 30 Apr 2026 10:12:45 +0900</pubDate>
       <guid>https://JaeSim.github.io/categories/cuda/</guid>
       <description></description>
     </item>
     <item>
       <title>GPU</title>
       <link>https://JaeSim.github.io/categories/gpu/</link>
-      <pubDate>Fri, 24 Apr 2026 14:49:24 +0900</pubDate>
+      <pubDate>Thu, 30 Apr 2026 10:12:45 +0900</pubDate>
       <guid>https://JaeSim.github.io/categories/gpu/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>NVIDA</title>
-      <link>https://JaeSim.github.io/categories/nvida/</link>
-      <pubDate>Fri, 24 Apr 2026 14:49:24 +0900</pubDate>
-      <guid>https://JaeSim.github.io/categories/nvida/</guid>
       <description></description>
     </item>
     <item>
@@ -58,13 +86,6 @@
       <description></description>
     </item>
     <item>
-      <title>Study</title>
-      <link>https://JaeSim.github.io/categories/study/</link>
-      <pubDate>Tue, 02 Sep 2025 11:52:47 +0900</pubDate>
-      <guid>https://JaeSim.github.io/categories/study/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Vector Database</title>
       <link>https://JaeSim.github.io/categories/vector-database/</link>
       <pubDate>Tue, 02 Sep 2025 11:52:47 +0900</pubDate>
@@ -76,13 +97,6 @@
       <link>https://JaeSim.github.io/categories/learned-query-optimizer/</link>
       <pubDate>Thu, 28 Aug 2025 11:32:49 +0900</pubDate>
       <guid>https://JaeSim.github.io/categories/learned-query-optimizer/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Reserach</title>
-      <link>https://JaeSim.github.io/categories/reserach/</link>
-      <pubDate>Mon, 04 Aug 2025 09:44:51 +0900</pubDate>
-      <guid>https://JaeSim.github.io/categories/reserach/</guid>
       <description></description>
     </item>
     <item>
