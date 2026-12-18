@@ -12,7 +12,10 @@ categories = ["GPU", "NVIDA", "CUDA"]
 
 
 ### **CUDA programing**
-Reference : https://docs.nvidia.com/cuda/cuda-programming-guide/index.html
+Reference : https://docs.nvidia.com/cuda/cuda-programming-guide/index.html <br>
+Reference : https://docs.nvidia.com/datacenter/tesla/drivers/software-deployment-workflow.html <br>
+Reference : https://images.nvidia.com/aem-dam/en-zz/Solutions/data-center/nvidia-ampere-architecture-whitepaper.pdf  <br>
+Reference : https://modal.com/gpu-glossary/readme
 
 **CUDA (Computed Unified Device Architecture)** 는  개발한 GPU 개발 툴 이다.
 NVIDIA에서 GPU를 활용한 병렬 프로그래밍을 가능하게 만드는 소프트웨어만드는 C++기반의 언어 (소프트웨어 플랫폼)
@@ -271,7 +274,7 @@ CUDA 12.0 ~ 부터는 ```cudaInitDevice``` , ```cudaSetDevice``` 를이용해서
 
 
 ### **Error Checking in CUDA**
-모든 CUDA API는 ```cudaError_t``` 형태의 값을 반환하는데, 오류가 없으면 ```cudaSuccess`` 이다.
+모든 CUDA API는 ```cudaError_t``` 형태의 값을 반환하는데, 오류가 없으면 ```cudaSuccess``` 이다.
 기본값은 ```cudaSuccess``` 이고, 오류가 발생하면 덮어씌어진다.<br>
 ```cudaGetLastError``` 이나 ```cudaPeekLastError``` 로 마지막 에러를 확인하자
 

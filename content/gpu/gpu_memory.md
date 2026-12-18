@@ -86,7 +86,7 @@ kernel에서도 접근이 가능한데 *read-only* 다
 
 GPU는 ***L1 과 L2 cache를 가지는 multi-level cache 를 가지고 있다.***
 
-L2 는 ***_***모든 SM에 공유*** 되며 `l2CacheSize` 로 조회 가능.
+L2 는 ***모든 SM에 공유*** 되며 `l2CacheSize` 로 조회 가능.
 
 L1 은 SM 에 physical리 located 되며, shared 메모리랑 같이 사용. <br>
 L1 cache는 커널에서 shared memory로 사용하지 않으면 모두 L1 cache가 된다.
